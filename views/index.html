@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Blue Lagoon Pools — Southern California's premier luxury pool builders since 1998. Custom pools, spas, outdoor kitchens, and full backyard remodels." />
+  <title>Blue Lagoon Pools — Luxury Pool Builders, Southern California</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Poppins: 400 + 700 -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+  <!-- ░░░ CUSTOM CURSOR ░░░ -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+
+      <a href="#hero" class="nav__logo" aria-label="Blue Lagoon Pools — Home">
+        BLUE LAGOON POOLS<span class="nav__logo-dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#work"     class="nav__link">Our Work</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#about"    class="nav__link">About</a></li>
+          <li><a href="#contact"  class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn--nav">Get a Quote</a>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+      <ul>
+        <li><a href="#work"     class="mobile-menu__link">Our Work</a></li>
+        <li><a href="#services" class="mobile-menu__link">Services</a></li>
+        <li><a href="#about"    class="mobile-menu__link">About</a></li>
+        <li><a href="#contact"  class="mobile-menu__link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--orange mobile-menu__cta">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="hero" aria-labelledby="heroHeading">
+
+      <!-- Animated SVG water -->
+      <div class="hero__waves" aria-hidden="true">
+        <svg class="waves-svg" viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="wave wave--1" d="M0,160 C360,260 1080,60 1440,160 L1440,320 L0,320 Z" />
+          <path class="wave wave--2" d="M0,200 C480,100 960,280 1440,200 L1440,320 L0,320 Z" />
+          <path class="wave wave--3" d="M0,240 C300,180 1140,280 1440,240 L1440,320 L0,320 Z" />
+        </svg>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" aria-hidden="true">Southern California's Premier Luxury Pool Builders</p>
+        <h1 class="hero__headline" id="heroHeading">
+          <span class="hero__line">BUILD YOUR</span>
+          <span class="hero__line hero__line--accent">DREAM POOL.</span>
+        </h1>
+        <p class="hero__sub">Southern California's premier luxury pool builders since 1998.</p>
+        <div class="hero__ctas">
+          <a href="#work"    class="btn btn--orange btn--lg cta-hover">View Our Work</a>
+          <a href="#process" class="btn btn--outline btn--lg">Watch Our Story</a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-label="Scroll down">
+        <span class="hero__scroll-label">SCROLL</span>
+        <div class="hero__scroll-arrow" aria-hidden="true">
+          <svg width="20" height="30" viewBox="0 0 20 30" fill="none">
+            <line x1="10" y1="0" x2="10" y2="22" stroke="white" stroke-width="2"/>
+            <polyline points="3,16 10,24 17,16" stroke="white" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MARQUEE
+    ============================================================ -->
+    <div class="marquee" aria-label="Services offered" role="marquee">
+      <div class="marquee__track">
+        <div class="marquee__inner">
+          <span>LUXURY POOLS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>CUSTOM SPAS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>OUTDOOR KITCHENS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>FIRE FEATURES</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>FULL REMODELS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>WATER FEATURES</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <!-- Duplicate for seamless loop -->
+          <span>LUXURY POOLS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>CUSTOM SPAS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>OUTDOOR KITCHENS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>FIRE FEATURES</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>FULL REMODELS</span><span class="marquee__sep" aria-hidden="true">*</span>
+          <span>WATER FEATURES</span><span class="marquee__sep" aria-hidden="true">*</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SERVICES
+    ============================================================ -->
+    <section class="services" id="services" aria-labelledby="servicesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label-tag">WHAT WE BUILD</span>
+          <h2 class="section-title" id="servicesHeading">Crafted for<br>the California life.</h2>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card reveal" style="--delay:0s" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M2 12c2.5-2 5-3 10-3s7.5 1 10 3"/></svg>
+            </div>
+            <h3 class="service-card__title">Custom Swimming Pools</h3>
+            <p class="service-card__desc">Infinity edges, lagoon shapes, lap pools — engineered to your land and lifestyle.</p>
+            <a href="#contact" class="service-card__link cta-hover">
+              Start Design
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal" style="--delay:0.1s" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            </div>
+            <h3 class="service-card__title">Spas &amp; Hot Tubs</h3>
+            <p class="service-card__desc">Integrated or standalone — hydrotherapy jets, LED lighting, smart controls.</p>
+            <a href="#contact" class="service-card__link cta-hover">
+              Explore Spas
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal" style="--delay:0.2s" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+            </div>
+            <h3 class="service-card__title">Outdoor Kitchens</h3>
+            <p class="service-card__desc">Built-in grills, pizza ovens, bars, and shade structures — your backyard restaurant.</p>
+            <a href="#contact" class="service-card__link cta-hover">
+              See Kitchens
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal" style="--delay:0.3s" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 class="service-card__title">Full Backyard Remodels</h3>
+            <p class="service-card__desc">Total transformation — hardscape, landscape, pool, fire, water, and lighting. One team.</p>
+            <a href="#contact" class="service-card__link cta-hover">
+              Full Remodel
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURED PROJECTS — Horizontal Scroll Gallery
+    ============================================================ -->
+    <section class="work" id="work" aria-labelledby="workHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label-tag label-tag--navy">OUR WORK</span>
+          <h2 class="section-title section-title--navy" id="workHeading">Our work<br>speaks.</h2>
+          <p class="section-sub reveal">Drag to explore →</p>
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery" role="list" aria-label="Project gallery">
+
+        <div class="gallery__card" role="listitem" tabindex="0">
+          <div class="gallery__card-img gallery__card-img--1" aria-hidden="true"></div>
+          <div class="gallery__card-body">
+            <h3 class="gallery__card-title">The Infinity Estate</h3>
+            <span class="gallery__card-loc">Malibu, CA</span>
+          </div>
+        </div>
+
+        <div class="gallery__card" role="listitem" tabindex="0">
+          <div class="gallery__card-img gallery__card-img--2" aria-hidden="true"></div>
+          <div class="gallery__card-body">
+            <h3 class="gallery__card-title">Desert Oasis Resort</h3>
+            <span class="gallery__card-loc">Palm Springs, CA</span>
+          </div>
+        </div>
+
+        <div class="gallery__card" role="listitem" tabindex="0">
+          <div class="gallery__card-img gallery__card-img--3" aria-hidden="true"></div>
+          <div class="gallery__card-body">
+            <h3 class="gallery__card-title">Lagoon Retreat</h3>
+            <span class="gallery__card-loc">Newport Beach, CA</span>
+          </div>
+        </div>
+
+        <div class="gallery__card" role="listitem" tabindex="0">
+          <div class="gallery__card-img gallery__card-img--4" aria-hidden="true"></div>
+          <div class="gallery__card-body">
+            <h3 class="gallery__card-title">The Bel-Air Spa</h3>
+            <span class="gallery__card-loc">Bel-Air, CA</span>
+          </div>
+        </div>
+
+        <div class="gallery__card" role="listitem" tabindex="0">
+          <div class="gallery__card-img gallery__card-img--5" aria-hidden="true"></div>
+          <div class="gallery__card-body">
+            <h3 class="gallery__card-title">Fire &amp; Water Villa</h3>
+            <span class="gallery__card-loc">Calabasas, CA</span>
+          </div>
+        </div>
+
+        <div class="gallery__card" role="listitem" tabindex="0">
+          <div class="gallery__card-img gallery__card-img--6" aria-hidden="true"></div>
+          <div class="gallery__card-body">
+            <h3 class="gallery__card-title">Hillside Sanctuary</h3>
+            <span class="gallery__card-loc">Hollywood Hills, CA</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STATS
+    ============================================================ -->
+    <section class="stats" id="about" aria-labelledby="statsHeading">
+      <div class="container">
+        <h2 class="visually-hidden" id="statsHeading">Our numbers</h2>
+        <div class="stats__grid">
+
+          <div class="stat reveal">
+            <span class="stat__num" data-target="500" data-suffix="+">0</span>
+            <span class="stat__label">Pools Built</span>
+          </div>
+
+          <div class="stat reveal" style="--delay:0.1s">
+            <span class="stat__num" data-target="25" data-suffix="+">0</span>
+            <span class="stat__label">Years Experience</span>
+          </div>
+
+          <div class="stat reveal" style="--delay:0.2s">
+            <span class="stat__num" data-target="4" data-suffix=".9★">0</span>
+            <span class="stat__label">Average Rating</span>
+          </div>
+
+          <div class="stat reveal" style="--delay:0.3s">
+            <span class="stat__num" data-target="100" data-suffix="%">0</span>
+            <span class="stat__label">Licensed &amp; Insured</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROCESS
+    ============================================================ -->
+    <section class="process" id="process" aria-labelledby="processHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label-tag">HOW IT WORKS</span>
+          <h2 class="section-title" id="processHeading">From dream<br>to dive-in.</h2>
+        </div>
+
+        <div class="process__steps">
+
+          <div class="process__step process__step--left reveal">
+            <div class="process__step-card">
+              <span class="process__step-ghost" aria-hidden="true">01</span>
+              <h3 class="process__step-title">Free Consultation</h3>
+              <p class="process__step-desc">We visit your property, listen to your vision, and map out the possibilities — all at no cost.</p>
+            </div>
+          </div>
+
+          <div class="process__step process__step--right reveal" style="--delay:0.1s">
+            <div class="process__step-card">
+              <span class="process__step-ghost" aria-hidden="true">02</span>
+              <h3 class="process__step-title">Custom 3D Design</h3>
+              <p class="process__step-desc">Our designers build a photorealistic 3D rendering of your future backyard — before a single shovel hits dirt.</p>
+            </div>
+          </div>
+
+          <div class="process__step process__step--left reveal" style="--delay:0.15s">
+            <div class="process__step-card">
+              <span class="process__step-ghost" aria-hidden="true">03</span>
+              <h3 class="process__step-title">Permits &amp; Approvals</h3>
+              <p class="process__step-desc">We handle every permit, HOA submission, and city approval. You don't lift a finger.</p>
+            </div>
+          </div>
+
+          <div class="process__step process__step--right reveal" style="--delay:0.2s">
+            <div class="process__step-card">
+              <span class="process__step-ghost" aria-hidden="true">04</span>
+              <h3 class="process__step-title">Expert Construction</h3>
+              <p class="process__step-desc">Our licensed crews build with precision, keeping you updated at every milestone.</p>
+            </div>
+          </div>
+
+          <div class="process__step process__step--left reveal" style="--delay:0.25s">
+            <div class="process__step-card">
+              <span class="process__step-ghost" aria-hidden="true">05</span>
+              <h3 class="process__step-title">Final Reveal</h3>
+              <p class="process__step-desc">The moment we've built toward — your breathtaking backyard, complete and ready to enjoy.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================ -->
+    <section class="testimonials" aria-labelledby="testimonialsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label-tag label-tag--navy">WHAT CLIENTS SAY</span>
+          <h2 class="section-title section-title--navy" id="testimonialsHeading">5 stars,<br>every time.</h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial reveal" style="--delay:0s">
+            <div class="testimonial__stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial__quote">"Blue Lagoon turned our flat, boring backyard into an absolute resort. The infinity pool overlooks the canyon and we still can't believe it's ours."</p>
+            <cite class="testimonial__author">
+              <strong>Jennifer &amp; Mark T.</strong>
+              <span>Malibu, CA</span>
+            </cite>
+          </blockquote>
+
+          <blockquote class="testimonial reveal" style="--delay:0.12s">
+            <div class="testimonial__stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial__quote">"From the 3D design to the final reveal — they were professional, on-time, and on-budget. The outdoor kitchen is better than any restaurant I've been to."</p>
+            <cite class="testimonial__author">
+              <strong>David R.</strong>
+              <span>Newport Beach, CA</span>
+            </cite>
+          </blockquote>
+
+          <blockquote class="testimonial reveal" style="--delay:0.24s">
+            <div class="testimonial__stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial__quote">"We interviewed six pool companies. Blue Lagoon won instantly — their portfolio, their process, and their people are simply on another level."</p>
+            <cite class="testimonial__author">
+              <strong>Sarah &amp; Chris M.</strong>
+              <span>Calabasas, CA</span>
+            </cite>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA BAND
+    ============================================================ -->
+    <section class="cta-band" aria-labelledby="ctaBandHeading">
+      <div class="container cta-band__inner">
+        <div class="cta-band__text">
+          <h2 class="cta-band__headline reveal" id="ctaBandHeading">READY TO BUILD<br>YOUR OASIS?</h2>
+          <p class="cta-band__sub reveal">No pressure. No obligation. Just a conversation about your dream backyard.</p>
+        </div>
+        <a href="#contact" class="btn btn--navy btn--lg reveal">Start Your Project</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT / FOOTER
+    ============================================================ -->
+    <section class="contact" id="contact" aria-labelledby="contactHeading">
+      <div class="container contact__grid">
+
+        <!-- Info -->
+        <div class="contact__info reveal">
+          <a href="/" class="contact__logo" aria-label="Blue Lagoon Pools">
+            BLUE LAGOON POOLS<span aria-hidden="true">.</span>
+          </a>
+          <p class="contact__tagline">Building California backyards since 1998.</p>
+
+          <ul class="contact__details">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z"/></svg>
+              <a href="tel:8185550199">(818) 555-0199</a>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@bluelagoonpools.com">info@bluelagoonpools.com</a>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>1234 Pool Blvd, Burbank, CA 91502</span>
+            </li>
+          </ul>
+
+          <div class="contact__socials">
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Houzz" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.5 2L3 8.5V22h7v-6h3v6h7V8.5L11.5 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact__form-wrap reveal" style="--delay:0.15s">
+          <h2 class="contact__form-title" id="contactHeading">Let's talk about<br>your backyard.</h2>
+          <form class="contact__form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text"  id="name"    name="name"    class="form-input" placeholder="Full Name *"    required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <input type="email" id="email"   name="email"   class="form-input" placeholder="Email Address *" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" class="form-input" placeholder="Phone Number" autocomplete="tel" />
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your project *" required rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--orange btn--lg form-submit cta-hover" id="formSubmit">
+              <span class="btn-label">Send My Request</span>
+              <span class="btn-loading" aria-hidden="true">Sending…</span>
+            </button>
+
+            <div class="form-response" id="formResponse" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer bar -->
+      <div class="footer-bar">
+        <div class="container footer-bar__inner">
+          <p>&copy; <span id="year"></span> Blue Lagoon Pools. All rights reserved. CSLB #1234567.</p>
+          <p>Burbank, CA · Serving All of Southern California</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="/js/main.js"></script>
+
+</body>
+</html>
